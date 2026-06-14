@@ -1,17 +1,17 @@
 #the mod name as displayed in-game
-displayName: "Java Mod Template"
+displayName: "Eisberi's Unit Construction"
 
 #the internal name of your mod
-name: "example-java-mod"
+name: "eisberi-unit-construction"
 
 #your name
-author: "You"
+author: "eisberi"
 
 #the fully qualified main class of the mod
-main: "example.ExampleJavaMod"
+main: "eisberi.EisberiUnitConstruction"
 
 #the mod description as seen in the mod dialog
-description: "A Mindustry Java mod template."
+description: "Eisberi's Unit Construction mod."
 
 #the mod version
 version: 1.0
